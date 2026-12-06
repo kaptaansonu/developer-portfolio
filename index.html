@@ -1,0 +1,538 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sonu Kumar | Developer Portfolio</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: #0b1220;
+            color: #e2e8f0;
+            font-family: Arial, sans-serif;
+            line-height: 1.7;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: auto;
+            padding: 30px 20px;
+        }
+
+        header {
+            text-align: center;
+            padding: 65px 20px;
+            background: #111c2e;
+            border-bottom: 2px solid #38bdf8;
+        }
+
+        header h1 {
+            font-size: 42px;
+            color: #ffffff;
+        }
+
+        header p {
+            color: #94a3b8;
+            margin: 10px 0;
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1e293b;
+            color: #38bdf8;
+            padding: 6px 15px;
+            border-radius: 20px;
+            margin-top: 10px;
+        }
+
+        nav {
+            text-align: center;
+            background: #162033;
+            padding: 15px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 5px 12px;
+            color: #e2e8f0;
+            text-decoration: none;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            margin-bottom: 40px;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 18px;
+            border-bottom: 1px solid #334155;
+            padding-bottom: 10px;
+        }
+
+        h3 {
+            color: #ffffff;
+            margin-bottom: 10px;
+        }
+
+        .card {
+            background: #162033;
+            border: 1px solid #334155;
+            border-radius: 12px;
+            padding: 22px;
+            margin-bottom: 18px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 18px;
+        }
+
+        a {
+            color: #38bdf8;
+            overflow-wrap: anywhere;
+        }
+
+        .button {
+            display: inline-block;
+            background: #38bdf8;
+            color: #0b1220;
+            padding: 9px 18px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 15px;
+        }
+
+        .button:hover {
+            background: #7dd3fc;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        th, td {
+            border: 1px solid #334155;
+            padding: 12px;
+            text-align: left;
+        }
+
+        th {
+            background: #1e293b;
+            color: #38bdf8;
+        }
+
+        .progress {
+            font-size: 30px;
+            color: #38bdf8;
+            font-weight: bold;
+        }
+
+        .muted {
+            color: #94a3b8;
+        }
+
+        footer {
+            text-align: center;
+            background: #111c2e;
+            padding: 25px;
+            color: #94a3b8;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 32px;
+            }
+
+            th, td {
+                padding: 8px;
+                font-size: 14px;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Sonu Kumar</h1>
+    <p>B.Tech CSE - Cyber Security</p>
+    <p>K.R. Mangalam University, Gurugram</p>
+
+    <span class="tag">
+        Aspiring Cybersecurity Professional
+    </span>
+
+    <br>
+
+    <a class="button" href="https://github.com/kaptaansonu">
+        View GitHub Profile
+    </a>
+</header>
+
+<nav>
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#progress">Progress</a>
+    <a href="#roadmap">Roadmap</a>
+    <a href="#contact">Contact</a>
+</nav>
+
+<main class="container">
+
+    <!-- ABOUT ME -->
+
+    <section id="about">
+        <h2>About Me</h2>
+
+        <div class="card">
+            <p>
+                I am a B.Tech Computer Science student specialising
+                in Cyber Security at K.R. Mangalam University.
+                I am interested in Python programming, Linux,
+                networking and cybersecurity.
+            </p>
+
+            <br>
+
+            <p>
+                My goal is to develop practical technical skills
+                through projects, coding platforms and continuous
+                learning.
+            </p>
+
+            <br>
+
+            <p><strong>Batch:</strong> 2026-2030</p>
+            <p><strong>Semester:</strong> 1</p>
+            <p><strong>Course Code:</strong> CSE103</p>
+        </div>
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>FinTrack</h3>
+
+                <p>
+                    A personal expense tracker with user
+                    authentication, expense categories,
+                    date filters and a modern dashboard.
+                </p>
+
+                <p class="muted">
+                    Python, Tkinter, Supabase
+                </p>
+
+                <a class="button"
+                   href="https://github.com/kaptaansonu/FinTrack">
+                    View Project
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CSE103 - Lab 3</h3>
+
+                <p>
+                    Practical exercises covering Git,
+                    GitHub, Markdown documentation,
+                    REST APIs and JSON.
+                </p>
+
+                <p class="muted">
+                    Git, Python, Bash, curl, jq
+                </p>
+
+                <a class="button"
+                   href="https://github.com/kaptaansonu/CSE103-LAB-3">
+                    View Repository
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>CSE103 - Lab 4</h3>
+
+                <p>
+                    Professional profile development,
+                    repository organisation and
+                    technical portfolio preparation.
+                </p>
+
+                <p class="muted">
+                    GitHub, Markdown
+                </p>
+
+                <a class="button"
+                   href="https://github.com/kaptaansonu/CSE103-Lab-4">
+                    View Repository
+                </a>
+            </div>
+
+            <div class="card">
+                <h3>Developer Portfolio</h3>
+
+                <p>
+                    A personal portfolio website presenting
+                    my projects, technical skills,
+                    coding progress and learning roadmap.
+                </p>
+
+                <p class="muted">
+                    HTML, CSS, GitHub Pages
+                </p>
+
+                <a class="button"
+                   href="https://github.com/kaptaansonu/developer-portfolio">
+                    View Repository
+                </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- TECHNICAL SKILLS -->
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+
+        <table>
+            <tr>
+                <th>Category</th>
+                <th>Skills and Technologies</th>
+            </tr>
+
+            <tr>
+                <td>Programming</td>
+                <td>Python</td>
+            </tr>
+
+            <tr>
+                <td>Operating Systems</td>
+                <td>Linux, Windows</td>
+            </tr>
+
+            <tr>
+                <td>Version Control</td>
+                <td>Git, GitHub</td>
+            </tr>
+
+            <tr>
+                <td>Web Development</td>
+                <td>HTML, CSS, JavaScript Basics</td>
+            </tr>
+
+            <tr>
+                <td>Database</td>
+                <td>Supabase, SQL Basics</td>
+            </tr>
+
+            <tr>
+                <td>Developer Tools</td>
+                <td>VS Code, Bash, curl, jq</td>
+            </tr>
+
+            <tr>
+                <td>Area of Interest</td>
+                <td>Cybersecurity, Network Security</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- CODING PROGRESS -->
+
+    <section id="progress">
+        <h2>Certifications & Coding Progress</h2>
+
+        <div class="grid">
+
+            <div class="card">
+                <h3>HackerRank</h3>
+
+                <div class="progress">3</div>
+
+                <p>Python problems solved</p>
+
+                <p class="muted">
+                    Python Basic certification:
+                    Attempted, not yet earned.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>LeetCode</h3>
+
+                <div class="progress">3</div>
+
+                <p>Problems solved</p>
+
+                <p class="muted">
+                    Two Sum, Palindrome Number,
+                    Roman to Integer
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>freeCodeCamp</h3>
+
+                <div class="progress">25</div>
+
+                <p>Learning steps completed</p>
+
+                <p class="muted">
+                    Cat Photo App and Cafe Menu
+                </p>
+            </div>
+
+        </div>
+
+        <a class="button"
+           href="https://github.com/kaptaansonu/developer-portfolio/blob/main/PROGRESS.md">
+            View Progress Tracker
+        </a>
+    </section>
+
+    <!-- LEARNING ROADMAP -->
+
+    <section id="roadmap">
+        <h2>Six-Semester Learning Roadmap</h2>
+
+        <div class="card">
+            <p>
+                My learning roadmap focuses on computer science
+                fundamentals, programming, development and
+                cybersecurity specialisation.
+            </p>
+
+            <br>
+
+            <table>
+                <tr>
+                    <th>Semester</th>
+                    <th>Focus Area</th>
+                </tr>
+
+                <tr>
+                    <td>1</td>
+                    <td>Programming and Foundations</td>
+                </tr>
+
+                <tr>
+                    <td>2</td>
+                    <td>Data Structures and Algorithms</td>
+                </tr>
+
+                <tr>
+                    <td>3</td>
+                    <td>Databases and Networking</td>
+                </tr>
+
+                <tr>
+                    <td>4</td>
+                    <td>Advanced Development</td>
+                </tr>
+
+                <tr>
+                    <td>5</td>
+                    <td>Cybersecurity Specialisation</td>
+                </tr>
+
+                <tr>
+                    <td>6</td>
+                    <td>Industry and Placement Preparation</td>
+                </tr>
+            </table>
+
+            <a class="button"
+               href="https://github.com/kaptaansonu/developer-portfolio/blob/main/LEARNING_ROADMAP.md">
+                View Full Roadmap
+            </a>
+        </div>
+    </section>
+
+    <!-- CONTACT INFORMATION -->
+
+    <section id="contact">
+        <h2>Contact</h2>
+
+        <div class="card">
+
+            <p>
+                <strong>Personal Email:</strong>
+
+                <a href="mailto:sonukumar240197@gmail.com">
+                    sonukumar240197@gmail.com
+                </a>
+            </p>
+
+            <br>
+
+            <p>
+                <strong>College Email:</strong>
+
+                <a href="mailto:2401410084@krmu.edu.in">
+                    2401410084@krmu.edu.in
+                </a>
+            </p>
+
+            <br>
+
+            <p>
+                <strong>GitHub:</strong>
+
+                <a href="https://github.com/kaptaansonu">
+                    github.com/kaptaansonu
+                </a>
+            </p>
+
+            <br>
+
+            <p>
+                <strong>University:</strong>
+                K.R. Mangalam University
+            </p>
+
+            <p>
+                <strong>Location:</strong>
+                Gurugram, India
+            </p>
+
+            <a class="button"
+               href="mailto:sonukumar240197@gmail.com">
+                Contact Me
+            </a>
+
+        </div>
+    </section>
+
+</main>
+
+<footer>
+    <p>&copy; 2026 Sonu Kumar</p>
+    <p>Built with HTML & CSS | Hosted on GitHub Pages</p>
+</footer>
+
+</body>
+</html>
